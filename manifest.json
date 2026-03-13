@@ -1,0 +1,10 @@
+{
+	"id": "semantic-proximity",
+	"name": "Semantic Proximity",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Визуализирует заметки на основе их семантической близости в виде точек на 2D карте",
+	"author": "Ivan",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
